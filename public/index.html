@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Chat App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="chat-container">
+    <canvas id="particles"></canvas> <!-- background animation -->
+
+    <header>
+      <h2>💬 Simple Chat Application</h2>
+      <div id="me"></div>
+    </header>
+
+    <div id="messages" class="messages"></div>
+
+    <form id="chat-form" autocomplete="off">
+      <input id="msg" type="text" placeholder="Type a message..." required />
+      <button type="submit">Send</button>
+    </form>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
